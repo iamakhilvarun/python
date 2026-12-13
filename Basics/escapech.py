@@ -1,7 +1,7 @@
 # \n skips the line in code
 split_string = " these \n lines\n are \n going\n to \n appear \n in several\n lines"
 print("split_string")
-# print(splitstring)
+# print(split_string)
 
 splittab = "these\twords\tare\tare\tgoing\tto\nappear\tin\tseveral\ttabs"
 # print(splittab)

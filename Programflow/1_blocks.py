@@ -11,7 +11,7 @@ print(age)
 if age < 18:
         print("Please come back in {0} years".format(18-age))
 elif age == 900:
-      print("sorry,nigga, game over")
+      print("sorry,blud, game over")
 
 else :
         print("You are old enough to vote")

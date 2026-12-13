@@ -1,4 +1,4 @@
-Name= "pussywaynder pussy"
+Name= "Hey wassup"
 
 for character in Name:
     print(character)

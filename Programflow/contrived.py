@@ -1,7 +1,7 @@
-numbers= (1,45,31,16,60)
-# In a (for-else) loop the ese block excutes only inf the loop completes without encountring a break
+numbers= (8,16,24,32)
+# In a (for-else) loop the else block excutes only if the loop completes without encountring a break
 for number in numbers:
-    if number % 8 == 0:
+    if number % 8 != 0:
         #reject the list 
         print ("numbers are unaccpectable")
         break

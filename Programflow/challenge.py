@@ -3,6 +3,9 @@ choice="-"#putting choice value "-" as choice should have value beofre i intiali
 while choice != 0:      
     if choice in "12345":
         print("you choose {}".format(choice))
+    elif choice in "0":
+        print("0:\tEXIT")
+        break
     else:
         print("please choose something form the menu 1 to 6")
         print("1:\tLearn pyhthon")
